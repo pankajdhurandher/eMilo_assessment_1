@@ -33,6 +33,7 @@ class _SplashScreenState extends State<SplashScreen> {
     bool hasSeenOnboarding = storage.getBool('hasSeenOnboarding');
     bool isLoggedIn = storage.getBool('isLoggedIn');
 
+    if (!hasSeenOnboarding) {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (context) => OnboardingScreen()),
